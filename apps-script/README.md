@@ -12,3 +12,6 @@ Lưu ý: mã là quyền gửi dữ liệu (không phải quyền đọc), chỉ
 
 ## Lưu ý 2.1
 Các lượt 2.0 đã lưu vẫn được giữ nguyên; tra cứu `Question_Bank` cũ. Lượt 2.1 tra cứu `Question_Bank_v21`. Cập nhật Code.gs, Manage deployments → Edit → New version → Deploy, giữ URL/mã hiện có nếu không chạy lại setupOwner_. 4 tình huống kiểm chứng AI mới tùy chọn nằm trong Goals_JSON.quiz vị trí 3–6 (0-based). Thang đo và nội dung đã sửa; không so sánh điểm 2.0 và 2.1 trực tiếp. Code.gs mới chỉ nhận version 2.1.
+
+## Bản sửa giao diện 2.1.1
+Không đổi phiên bản giao thức `2.1`, công thức chấm điểm hoặc cấu trúc Sheets; không cần deploy lại Code.gs nếu đã dùng Code.gs 2.1. Có tùy chọn lưu bản nháp trong sessionStorage (chỉ đáp án có cấu trúc, không lưu danh tính hoặc đồng ý gửi); lưu nháp mặc định tắt. Sau khi chỉnh đáp án, cần đồng ý lại ở bước cuối trước khi gửi. Link GitHub Pages thông thường chỉ xem kết quả; link riêng mới có thể lưu. Xóa/làm lại trên website không xóa các lượt đã gửi trong Sheets.
