@@ -1,0 +1,56 @@
+# Rà soát 2.1 — 13/12/2026
+
+- 138 câu đánh giá có cấu trúc, 11 câu bối cảnh, 4 lựa chọn mục tiêu bổ sung và 7 tình huống tùy chọn. Tất cả mã câu được giữ; câu thay đổi nội dung có version 2.1. Không kiểm định tâm trắc, không gán ngành theo giới tính, ngày sinh, đồ chơi hay Big Five.
+- 48 nhiệm vụ được viết lại theo hồ sơ nghề O*NET và BLS, không dùng thuật ngữ chuyên môn để kiểm tra kiến thức chưa học; các cặp có phương án cả hai không thích. 12 câu năng lực hỏi hành vi đã làm, không trộn năng lực với mong muốn học. 8 câu AI hỏi tần suất 4 tuần, thêm 4 tình huống kiểm chứng không tính điểm ngành.
+- BLS 2025–2035 là dự báo Mỹ. Chip/embedded dùng nghề gần với độ tin cậy thấp hơn; robot không có dự báo nghề riêng nên trung tính. IFR/IEA/TSMC là bằng chứng ngành/doanh nghiệp, không quy đổi số thiết bị/doanh thu thành số việc làm. Manpower Việt Nam là kỳ vọng quý; WEF là kỳ vọng doanh nghiệp. Không chuyển lương Mỹ sang mức lương Việt Nam. Stanford và NBER là working paper, QJE và Management Science đã qua phản biện. Microsoft/Anthropic là dữ liệu doanh nghiệp có thiên lệch mẫu.
+- Điểm tương lai là quy ước hỗ trợ chọn ngành, không có xác suất an toàn AI. Thu hẹp rubric chủ quan; 75% phù hợp, 25% tương lai; chỉ so ngành nằm trong 8 điểm cá nhân tốt nhất; độ nhạy 15–35%. Không chọn khi thiếu dữ liệu hoặc hoàn toàn đồng hạng. Không áp đặt nếu câu trả lời không phù hợp kỹ thuật.
+- Nguồn và phiên bản được ghi ở website, evidence-register.json và question-bank.json. Google Sheets giữ tab cũ cho dữ liệu 2.0; tab v21 cho dữ liệu 2.1.
+
+## Dữ liệu nghề đại diện
+
+| Nhóm | Nghề BLS Mỹ | Tăng trưởng 2025–2035 | Mức tương ứng | Nguồn |
+|---|---|---:|---|---|
+| software | Software developers (15-1252) | 10.2% | direct | https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm |
+| data | Data scientists (15-2051) | 35% | direct | https://www.bls.gov/ooh/math/data-scientists.htm |
+| cyber | Information security analysts (15-1212) | 21% | direct | https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm |
+| chip | Electronics engineers except computer (17-2072), proxy | 4% | proxy | https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm |
+| embedded | Computer hardware engineers (17-2061), proxy | 9% | proxy | https://www.bls.gov/ooh/architecture-and-engineering/computer-hardware-engineers.htm |
+| robot | Không có dự báo riêng tương đương | Không có riêng | missing | https://www.onetonline.org/link/summary/17-2199.08 |
+| power | Electrical engineers (17-2071) | 10% | direct | https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm |
+| mechanic | Mechanical engineers (17-2141) | 11% | direct | https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm |
+| civil | Civil engineers (17-2051) | 6% | direct | https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm |
+| industrial | Industrial engineers (17-2112) | 12% | direct | https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm |
+| chemical | Chemical engineers (17-2041) | 5% | direct | https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm |
+| env | Environmental engineers (17-2081) | 6% | direct | https://www.bls.gov/ooh/architecture-and-engineering/environmental-engineers.htm |
+
+## Nguồn tham khảo
+
+1. ManpowerGroup · 08/12/2026 · Khảo sát tuyển dụng quý I/2027 — https://www.manpower.com.vn/vi/insights/blogs/2026/12/manpowergroup-employment-outlook-survey-q1-2027-vietnam-findings — 264 doanh nghiệp Việt Nam; NEO 49%; ngành Thông tin 55%; Xây dựng & Bất động sản 71%. NEO là tỷ lệ dự kiến tăng trừ tỷ lệ dự kiến giảm nhân sự, không phải xác suất có việc.
+2. ManpowerGroup · 08/09/2026 · Khảo sát tuyển dụng quý IV/2026 — https://www.manpower.com.vn/en/insights/blogs/2026/09/manpowergroup-employment-outlook-survey-q4-2026-vietnam-findings — Tín hiệu tuyển dụng đầu vào ở kỹ thuật, AI, IT và dữ liệu; tự động hóa cũng làm thay đổi nhu cầu nhân lực.
+3. Adecco · 20/03/2026 · Vietnam Salary Guide 2026 — https://www.adecco.com/en-vn/insights/adecco-vietnam-salary-guide-2026 — Bối cảnh và hướng dẫn lương theo vai trò, thiên về lao động có kinh nghiệm; không phải mức lương chắc chắn của người mới tốt nghiệp.
+4. ITviec · Báo cáo lương IT 2025–2026 — https://itviec.com/bao-cao/luong-it-va-thi-truong-tuyen-dung-it-vietnam — Lương trung vị theo vị trí và kinh nghiệm trong mẫu khảo sát IT; không đại diện cho toàn bộ ngành nghề.
+5. Chính phủ · Quyết định 1017/QĐ-TTg · 21/09/2024 — https://vanban.chinhphu.vn/?docid=211239&pageid=27160&tagid=7&type=1 — Chương trình nhân lực bán dẫn đến 2030, định hướng 2050; mục tiêu đào tạo, không phải dự báo việc làm.
+6. Manpower · Vietnam Salary Guide 2027 — https://www.manpower.com.vn/en/insights/vietnam-salary-guide/2027 — Tham chiếu lương theo lĩnh vực, khu vực và thâm niên; cần đọc điều kiện từng vị trí.
+7. O*NET · Interest Profiler Manual · 2021 — https://www.onetcenter.org/reports/IP_Manual.html — Khung RIASEC của Holland cho khám phá sở thích nghề nghiệp. Bộ câu hỏi trên trang này tự biên soạn, không phải bài O*NET chuẩn hóa.
+8. ILO Việt Nam · 16/04/2026 — https://www.ilo.org/publications/generative-ai-and-jobs-viet-nam-labour-market-exposure-and-policy — 20,8% việc làm Việt Nam có nhiệm vụ có thể chịu tác động GenAI, 1,8% ở mức cao nhất (điều tra 2024). Không phải tỷ lệ mất việc; không bao quát robot.
+9. WEF · Future of Jobs Report 2027 · 02–03/12/2026 — https://www.weforum.org/publications/the-future-of-jobs-report-2027/2-jobs-outlook — Kỳ vọng doanh nghiệp quốc tế đến 2032: dữ liệu, an ninh, tự động hóa, IoT và chuyển đổi năng lượng có tín hiệu tăng trưởng. Không phải dự báo riêng Việt Nam.
+10. WEF · Future of Jobs 2027 · Skills Outlook — https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook — AI literacy, tư duy phân tích/hệ thống, thích ứng, sáng tạo và cộng tác là kỹ năng quan trọng.
+11. IPIP · International Personality Item Pool — https://www.ipip.ori.org/ — Tham khảo các chiều Big Five và thang đo công khai. 20 câu trên trang tự viết theo hành vi, có đảo chiều; không phải thang chuẩn hóa tiếng Việt.
+12. OECD · The State of Global Teenage Career Preparation · 20/05/2025 — https://doi.org/10.1787/d5f8e3f2-en — PISA 2000–2022 trên hơn 80 quốc gia; khám phá nghề, trải nghiệm và trao đổi nghề liên quan tới kết quả sau phổ thông. Không suy ra năng lực từ đồ chơi.
+13. ILO · Global GenAI exposure index 2025 — https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure — Đo mức phơi nhiễm theo nhiệm vụ, không suy ra tỷ lệ mất việc.
+14. BLS · Employment Projections 2025–2035 · 27/08/2026 — https://www.bls.gov/news.release/ecopro.nr0.htm — Dự báo việc làm Mỹ tăng 3,5% toàn nền kinh tế; dùng để so sánh định hướng nghề đại diện, không suy ra nhu cầu hoặc lương Việt Nam.
+15. BLS · Occupational Outlook Handbook / số liệu 2025–2035 — https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm — Tỷ lệ tăng trưởng nghề, số cơ hội và yêu cầu đào tạo ở Mỹ. Tham chiếu thêm các trang OOH riêng của từng nghề, tránh trộn dự báo 2024–2034 với 2025–2035.
+16. IFR · World Robotics 2026 · 24/09/2026 — https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally — Năm 2025: trên 600.000 robot công nghiệp lắp mới, tăng 11%; hơn 5 triệu robot đang vận hành. Đo thiết bị, không đo việc làm kỹ sư.
+17. IEA · Ensuring a Skilled Renewable Energy and Energy Efficiency Workforce · 30/06/2026 — https://www.iea.org/reports/ensuring-a-skilled-renewable-energy-and-energy-efficiency-workforce — Dữ liệu tuyển dụng trực tuyến, mô hình việc làm 2024 và ba khảo sát năm 2025 với hơn 700 người trả lời. Nhu cầu và thiếu hụt kỹ năng trong lưới điện, năng lượng tái tạo và hiệu suất năng lượng.
+18. Microsoft · Work Trend Index 2026 · 05/05/2026 — https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization — Khảo sát 20.000 lao động dùng AI tại 10 quốc gia. Phân tích hơn 100.000 cuộc trò chuyện Copilot: 49% thuộc mục đích hỗ trợ công việc nhận thức. Mẫu người dùng sản phẩm, không phải tỷ lệ mất việc.
+19. Anthropic · Labor market impacts of AI · 05/03/2026 — https://www.anthropic.com/research/labor-market-impacts — Kết hợp khả năng lý thuyết và sử dụng AI thực tế; chưa thấy thất nghiệp tăng có hệ thống ở nhóm phơi nhiễm cao nhưng có tín hiệu tuyển lao động trẻ chậm lại. Phạm vi và thiên lệch dữ liệu sản phẩm.
+20. TSMC · Báo cáo thường niên 2025 — https://investor.tsmc.com/static/annualReports/2025/english/index.html — Doanh thu USD tăng 35,9%; công nghệ 2 nm sản xuất hàng loạt Q4/2025; nhu cầu HPC, ô tô, IoT, chip tiết kiệm năng lượng. Kết quả doanh nghiệp không phải dự báo tuyển dụng Việt Nam.
+21. Brynjolfsson, Li & Raymond · Quarterly Journal of Economics 2025 · peer-reviewed — https://doi.org/10.1093/qje/qjae044 — Nghiên cứu 5.172 nhân viên hỗ trợ khách hàng với trợ lý GenAI; hiệu quả năng suất khác nhau theo người lao động, không trực tiếp đo số việc làm hoặc lương.
+22. Cui và cộng sự · Management Science 2026 · peer-reviewed — https://doi.org/10.1287/mnsc.2025.00535 — Ba thí nghiệm ngẫu nhiên tại Microsoft, Accenture và một công ty Fortune 100. 4.867 lập trình viên; bản báo cáo nghiên cứu ghi nhận số nhiệm vụ hoàn thành tăng khoảng 26%, không phải dự báo nhu cầu tuyển dụng.
+23. Brynjolfsson, Chandar & Chen · Stanford Digital Economy Lab · working paper, cập nhật 12/08/2026 — https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/ — Dữ liệu bảng lương Mỹ đến 06/2026: việc làm nhóm 22–25 tuổi ở nghề phơi nhiễm AI cao thấp hơn 19% so với quỹ đạo tương đối của nhóm ít phơi nhiễm; chủ yếu qua tuyển mới. Mô tả, chưa chứng minh nhân quả; không suy sang Việt Nam.
+24. Hampole và cộng sự · NBER Working Paper 33509 · sửa 09/2025 — https://www.nber.org/papers/w33509 — Mức phơi nhiễm trung bình và độ tập trung nhiệm vụ chịu AI khác nhau; tái phân bổ công việc có thể bù một phần thay thế. Working paper, không phải dự báo cá nhân.
+25. O*NET · Robotics Engineers · hồ sơ nghề 2026 — https://www.onetonline.org/link/summary/17-2199.08 — Kiểm tra thiết kế, xử lý tín hiệu, lập trình, tích hợp, kiểm thử robot. Dùng để xây tình huống nghề, không sao chép bài trắc nghiệm.
+26. O*NET · Electronics Engineers · hồ sơ nghề 2026 — https://www.onetonline.org/link/summary/17-2072.00 — Mạch, thiết bị điện tử, đặc tả, phần mềm mô phỏng, thiết kế và kiểm chứng.
+27. O*NET · Data Scientists · hồ sơ nghề 2026 — https://www.onetonline.org/link/summary/15-2051.00 — Làm sạch, phân tích, trực quan, kiểm định mô hình và truyền đạt kết quả.
+28. O*NET · Software Developers · hồ sơ nghề 2026 — https://www.onetonline.org/link/summary/15-1252.00 — Nhiệm vụ và bối cảnh công việc; dữ liệu nhiệm vụ cập nhật 2025, nghề không chỉ viết mã.
+29. O*NET · Information Security Analysts · hồ sơ nghề 2026 — https://www.onetonline.org/link/summary/15-1212.00 — Đánh giá rủi ro, giám sát, bảo vệ hệ thống và ứng phó sự cố; có trách nhiệm và khả năng làm ngoài giờ.
