@@ -48,12 +48,28 @@ with sync_playwright() as p:
         page.goto(URL)
         expect(page.get_by_role("heading",name="Bắt đầu từ chính em")).to_be_visible()
         no_overflow(page)
-        page.locator("#mathgrade").fill("11")
+        expect(page.locator("[data-grade]")).to_have_count(24)
+        assert all(not i.get_attribute("required") for i in page.locator("[data-grade]").all())
+        page.locator("#score_10_1_math").fill("11")
         next_page(page)
         expect(page.get_by_role("heading",name="Bắt đầu từ chính em")).to_be_visible()
-        page.locator("#mathgrade").fill("8.5")
+        expect(page.locator("#grade-error")).to_be_visible()
+        page.locator("#score_10_1_math").fill("abc")
+        next_page(page)
+        expect(page.locator("#grade-error")).to_be_visible()
+        page.locator("#score_10_1_math").fill("8,75")
+        page.locator("#score_10_2_math").fill("8.85")
+        page.locator("#score_11_1_phys").fill("0")
+        page.locator("#score_11_2_phys").fill("10")
+        assert page.locator("#score_12_2_math").input_value()==""
+        no_overflow(page)
         page.locator("#nickname").fill("QA_PRIVATE_NAME")
         page.locator("#notes").fill("QA_PRIVATE_NOTE")
+        next_page(page)
+        page.locator('[data-action="back"]').click()
+        assert page.locator("#score_10_1_math").input_value()=="8,75"
+        assert page.locator("#score_10_2_math").input_value()=="8.85"
+        assert page.locator("#score_12_2_math").input_value()==""
         next_page(page)
         expect(page.locator("#status")).to_be_visible()
         next_page(page)
@@ -76,6 +92,14 @@ with sync_playwright() as p:
         expect(page.locator(".rankcard").first).to_contain_text("Kỹ thuật phần mềm")
         expect(page.get_by_text("NGÀNH DUY NHẤT ĐƯỢC ĐỀ XUẤT",exact=True)).to_have_count(1)
         assert page.locator("#save-status").inner_text().startswith("Chưa có kết nối")
+        math_report=page.locator(".grade-summary-card").filter(has_text="Toán")
+        expect(math_report).to_contain_text("8,75")
+        expect(math_report).to_contain_text("8,85")
+        expect(math_report).to_contain_text("TB 8,8/10")
+        expect(math_report).to_contain_text("2/6 học kỳ")
+        phys_report=page.locator(".grade-summary-card").filter(has_text="Vật lý")
+        expect(phys_report).to_contain_text("TB 5/10")
+        expect(page.locator(".grade-summary-card")).to_have_count(2)
         no_overflow(page)
         page.locator("details").filter(has=page.locator("summary",has_text="Nguồn tham khảo")).locator("summary").click()
         no_overflow(page)
@@ -95,6 +119,7 @@ with sync_playwright() as p:
         page.locator('[data-action="reset"]').click()
         expect(page.get_by_role("heading",name="Bắt đầu từ chính em")).to_be_visible()
         assert page.locator("#nickname").input_value()==""
+        assert page.locator("#score_10_1_math").input_value()==""
         assert not errors,errors
         passed(f"full survey, validation, back, report, TXT, PDF, edit, reset @ {width}px")
         context.close()
@@ -104,6 +129,7 @@ with sync_playwright() as p:
     page.locator('[data-draft]').check()
     page.locator("#nickname").fill("PRIVATE")
     page.locator("#dob").fill("2000-01-01")
+    page.locator("#score_12_1_math").fill("9,75")
     next_page(page)
     fill_page(page)
     next_page(page)
@@ -111,6 +137,7 @@ with sync_playwright() as p:
     expect(page.locator("#status")).to_contain_text("18 / 138")
     page.locator('[data-step="0"]').click()
     assert page.locator("#nickname").input_value()=="" and page.locator("#dob").input_value()==""
+    assert page.locator("#score_12_1_math").input_value()==""
     page.locator('[data-draft]').uncheck()
     assert page.evaluate("sessionStorage.getItem('career-assessment-draft-2.1') === null")
     passed("opt-in draft restores responses, not identifiers; opt-out clears draft")
