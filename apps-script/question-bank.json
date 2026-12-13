@@ -1,0 +1,1045 @@
+[
+  [
+    "r0",
+    "RIASEC",
+    "Lắp ráp hoặc sửa một đồ vật bằng dụng cụ phù hợp.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r1",
+    "RIASEC",
+    "Tự tìm nguyên nhân của một hiện tượng thay vì chỉ học thuộc.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r2",
+    "RIASEC",
+    "Tạo bản vẽ, hình ảnh, video hoặc ý tưởng theo cách riêng.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r3",
+    "RIASEC",
+    "Kiên nhẫn hướng dẫn người khác hiểu bài hoặc giải quyết khó khăn.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r4",
+    "RIASEC",
+    "Thuyết phục nhóm chọn phương án và chủ động dẫn dắt.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r5",
+    "RIASEC",
+    "Sắp xếp thông tin, lập danh sách và kiểm tra sai sót.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r6",
+    "RIASEC",
+    "Tạo mô hình hoặc thao tác với thiết bị, vật liệu.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r7",
+    "RIASEC",
+    "Giải một vấn đề logic có nhiều bước.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r8",
+    "RIASEC",
+    "Tìm cách thể hiện một ý tưởng sao cho độc đáo và đẹp.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r9",
+    "RIASEC",
+    "Làm việc trực tiếp với người khác để hỗ trợ họ.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r10",
+    "RIASEC",
+    "Lên kế hoạch cho một dự án, thương lượng và chịu trách nhiệm.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r11",
+    "RIASEC",
+    "Làm việc theo quy trình rõ ràng, ghi chép chính xác.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r12",
+    "RIASEC",
+    "Đo đạc, thử nghiệm và cải thiện một vật thể hoạt động thực tế.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r13",
+    "RIASEC",
+    "Đọc tài liệu để hiểu sâu một câu hỏi chưa có đáp án ngay.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r14",
+    "RIASEC",
+    "Thích công việc có tự do sáng tạo, nhiều phương án biểu đạt.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r15",
+    "RIASEC",
+    "Lắng nghe, giải thích và phối hợp để người khác tiến bộ.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r16",
+    "RIASEC",
+    "Khởi xướng hoạt động, tổ chức nguồn lực và quyết định.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "r17",
+    "RIASEC",
+    "Kiểm tra dữ liệu hoặc hồ sơ để phát hiện điểm không nhất quán.",
+    "1–5; 0 chưa biết",
+    "Tính điểm RIASEC"
+  ],
+  [
+    "software0",
+    "Nhiệm vụ kỹ thuật",
+    "Tạo website, ứng dụng hoặc công cụ giải quyết một vấn đề thật.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "software1",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm và sửa lỗi trong chương trình cho đến khi mọi thứ chạy đúng.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "software2",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm nguyên nhân ứng dụng bị chậm khi có nhiều người đăng nhập rồi sửa và kiểm thử.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "software3",
+    "Nhiệm vụ kỹ thuật",
+    "Đọc mã người khác, viết ca kiểm thử và bảo trì phần mềm nhiều năm.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "data0",
+    "Nhiệm vụ kỹ thuật",
+    "Phân tích bảng số liệu để tìm quy luật và kiểm tra một giả thuyết.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "data1",
+    "Nhiệm vụ kỹ thuật",
+    "Thử nghiệm các mô hình dự đoán và tìm lý do vì sao mô hình sai.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "data2",
+    "Nhiệm vụ kỹ thuật",
+    "Kiểm tra dữ liệu thiếu/sai rồi đo xem mô hình dự đoán mới có tốt hơn cách cũ.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "data3",
+    "Nhiệm vụ kỹ thuật",
+    "Học xác suất, thống kê và giải thích sai số của mô hình.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "cyber0",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm cách bảo vệ tài khoản, hệ thống và phát hiện cấu hình không an toàn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "cyber1",
+    "Nhiệm vụ kỹ thuật",
+    "Tò mò cách máy chủ, mạng và hệ điều hành hoạt động khi bị lỗi.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "cyber2",
+    "Nhiệm vụ kỹ thuật",
+    "Phân tích nhật ký đăng nhập lạ để đề xuất bảo vệ tài khoản hợp pháp.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "cyber3",
+    "Nhiệm vụ kỹ thuật",
+    "Kiểm tra cấu hình bảo mật trong lab được phép và chuẩn bị phương án xử lý sự cố.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chip0",
+    "Nhiệm vụ kỹ thuật",
+    "Tò mò một con chip được thiết kế, kiểm tra và chế tạo như thế nào.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chip1",
+    "Nhiệm vụ kỹ thuật",
+    "Kiên nhẫn đọc sơ đồ mạch logic, mô phỏng và kiểm tra tín hiệu.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chip2",
+    "Nhiệm vụ kỹ thuật",
+    "Mô phỏng nhiều tổ hợp tín hiệu mạch số để kiểm chứng trước khi chế tạo chip.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chip3",
+    "Nhiệm vụ kỹ thuật",
+    "Học vật lý linh kiện, logic số và đọc thông số điện tử chi tiết.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "embedded0",
+    "Nhiệm vụ kỹ thuật",
+    "Viết chương trình điều khiển cảm biến, đèn hoặc thiết bị điện tử.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "embedded1",
+    "Nhiệm vụ kỹ thuật",
+    "Thích kết hợp lập trình với phần cứng để tạo một thiết bị hoạt động.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "embedded2",
+    "Nhiệm vụ kỹ thuật",
+    "Kiểm tra cảm biến, kết nối và mã điều khiển khi thiết bị đo gửi sai số.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "embedded3",
+    "Nhiệm vụ kỹ thuật",
+    "Làm thiết bị có giới hạn pin, bộ nhớ, thời gian phản hồi rồi kiểm thử.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "robot0",
+    "Nhiệm vụ kỹ thuật",
+    "Thiết kế robot hoặc hệ thống máy móc tự điều chỉnh theo cảm biến.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "robot1",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm cách làm dây chuyền hoạt động nhanh, ổn định và ít lỗi hơn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "robot2",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm lỗi logic điều khiển và cơ chế an toàn khi băng chuyền ngừng.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "robot3",
+    "Nhiệm vụ kỹ thuật",
+    "Mô phỏng PLC/robot, chạy thử chu trình rồi nghiệm thu cùng người vận hành.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "power0",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm hiểu cách phát điện, truyền tải và sử dụng điện an toàn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "power1",
+    "Nhiệm vụ kỹ thuật",
+    "Muốn tính toán công suất, tiết kiệm năng lượng hoặc thiết kế hệ thống điện.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "power2",
+    "Nhiệm vụ kỹ thuật",
+    "Tính công suất và chọn thiết bị bảo vệ theo tiêu chuẩn cho tòa nhà hoặc hệ pin mặt trời.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "power3",
+    "Nhiệm vụ kỹ thuật",
+    "Đọc sơ đồ hệ điện, kiểm tra thiết kế và phối hợp nghiệm thu an toàn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "mechanic0",
+    "Nhiệm vụ kỹ thuật",
+    "Thích tháo lắp hoặc tìm hiểu chuyển động, động cơ và các chi tiết cơ khí.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "mechanic1",
+    "Nhiệm vụ kỹ thuật",
+    "Vẽ, mô phỏng hoặc cải tiến một vật thể để bền hơn và dễ chế tạo hơn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "mechanic2",
+    "Nhiệm vụ kỹ thuật",
+    "Dựng CAD một chi tiết, chọn vật liệu rồi tính khả năng chịu lực.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "mechanic3",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm nguyên nhân chi tiết máy bị mòn/rung và cải tiến khả năng chế tạo.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "civil0",
+    "Nhiệm vụ kỹ thuật",
+    "Thích tìm hiểu vì sao nhà, cầu hoặc đường đứng vững và được xây dựng.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "civil1",
+    "Nhiệm vụ kỹ thuật",
+    "Muốn đọc bản vẽ, tính vật liệu và phối hợp triển khai một công trình.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "civil2",
+    "Nhiệm vụ kỹ thuật",
+    "Tính tải trọng cầu/nhà, đọc bản vẽ và tìm lỗi phối hợp trước thi công.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "civil3",
+    "Nhiệm vụ kỹ thuật",
+    "Đối chiếu bản vẽ, chất lượng và tiến độ ở công trường.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "industrial0",
+    "Nhiệm vụ kỹ thuật",
+    "Tìm cách bố trí quy trình, thời gian và nguồn lực để giảm lãng phí.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "industrial1",
+    "Nhiệm vụ kỹ thuật",
+    "Thích lập kế hoạch, phân tích dữ liệu kho hàng hoặc tối ưu tuyến giao hàng.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "industrial2",
+    "Nhiệm vụ kỹ thuật",
+    "Đo thời gian công đoạn, tìm nút thắt và thử cách bố trí giảm hàng chờ.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "industrial3",
+    "Nhiệm vụ kỹ thuật",
+    "Tối ưu lịch sản xuất, nhân lực và tồn kho bằng dữ liệu.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chemical0",
+    "Nhiệm vụ kỹ thuật",
+    "Thích tìm hiểu vì sao một vật liệu có độ bền, tính chất hoặc màu sắc khác nhau.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chemical1",
+    "Nhiệm vụ kỹ thuật",
+    "Muốn thiết kế quy trình biến đổi nguyên liệu thành sản phẩm an toàn, ổn định.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chemical2",
+    "Nhiệm vụ kỹ thuật",
+    "Thay đổi thông số nhiệt độ, áp suất hoặc vật liệu để tăng hiệu suất quy trình an toàn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "chemical3",
+    "Nhiệm vụ kỹ thuật",
+    "Đọc thông số hóa học, kiểm tra mẫu và kiểm soát sai lệch trong lab/nhà máy.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "env0",
+    "Nhiệm vụ kỹ thuật",
+    "Muốn tìm giải pháp giảm ô nhiễm, xử lý nước hoặc tiết kiệm tài nguyên.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "env1",
+    "Nhiệm vụ kỹ thuật",
+    "Thích đo lường và phân tích tác động môi trường của một quy trình.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "env2",
+    "Nhiệm vụ kỹ thuật",
+    "Dùng số liệu chất lượng nước để chọn quy trình xử lý và đánh giá đạt chuẩn.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "env3",
+    "Nhiệm vụ kỹ thuật",
+    "Khảo sát nguồn phát thải, đo hiệu quả xử lý và đề xuất giảm ô nhiễm.",
+    "1–5; 0 chưa biết",
+    "Sở thích ngành"
+  ],
+  [
+    "pair0",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Xây ứng dụng đặt lịch hoạt động ổn định | 2: Phân tích lịch sử đặt lịch và dự báo nhu cầu | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair1",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Cải tiến mô hình dự đoán bằng số liệu | 2: Kiểm chứng tín hiệu mạch logic trong chip | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair2",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Thiết kế khối logic bên trong chip | 2: Lập trình chip có sẵn để đọc cảm biến | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair3",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Sửa lỗi firmware/cảm biến của thiết bị IoT | 2: Kiểm tra cấu hình bảo mật và nhật ký mạng | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair4",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Điều tra truy cập trái phép vào hệ thống | 2: Thiết kế tính năng phần mềm cho người dùng | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair5",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Điều khiển robot và băng chuyền theo cảm biến | 2: Tính nguồn cấp, tải và bảo vệ điện dây chuyền | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair6",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Thiết kế nguồn điện và bảo vệ điện tòa nhà | 2: Tính kết cấu chịu lực và bản vẽ thi công tòa nhà | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair7",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Thiết kế cầu và kiểm tra tải trọng tại công trường | 2: Thiết kế chi tiết máy, kiểm tra độ bền và gia công | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair8",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Cải tiến cơ cấu truyền động, hình dạng và vật liệu máy | 2: Viết logic điều khiển máy tự vận hành | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair9",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Đo thời gian công đoạn và tối ưu lịch sản xuất | 2: Tính thông số biến đổi nguyên liệu và chất lượng hóa học | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair10",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Cải tiến quy trình tạo vật liệu/sản phẩm | 2: Đo nước thải, chọn phương án xử lý đạt chuẩn | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair11",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Giảm phát thải và xác minh chỉ tiêu môi trường | 2: Tối ưu tồn kho, năng suất và chi phí vận hành | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair12",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Viết phần mềm quản lý kho | 2: Dùng số liệu để thay đổi cách bố trí kho | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair13",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Cải tiến dự đoán bằng thống kê | 2: Thử thay đổi thông số vật liệu an toàn | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair14",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Mô phỏng mạch tích hợp kích thước nhỏ | 2: Thiết kế hệ điện quy mô nhà máy | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair15",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Viết firmware cho cảm biến tiết kiệm pin | 2: Tích hợp PLC và cảm biến trạm sản xuất | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair16",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Xác minh bất thường trong hệ thống mạng | 2: Kiểm tra sai khác bản vẽ và kết cấu tại hiện trường | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "pair17",
+    "So sánh nhiệm vụ",
+    "Chọn giữa A và B",
+    "1: Mô phỏng cải tiến cơ cấu máy bơm | 2: Tính hiệu quả sử dụng nước và quy trình xử lý | 3: Ngang nhau | 0: Chưa biết",
+    "Phân định ngành"
+  ],
+  [
+    "math",
+    "Năng lực",
+    "Em hiểu và giải được bài Toán nhiều bước nếu có thời gian.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "phys",
+    "Năng lực",
+    "Em có thể giải thích các hiện tượng Vật lý bằng nguyên lý đã học.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "chem",
+    "Năng lực",
+    "Em hiểu các khái niệm Hóa học và cách áp dụng chúng.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "code",
+    "Năng lực",
+    "Em có thể học hoặc đã thử viết một đoạn chương trình đơn giản.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "logic",
+    "Năng lực",
+    "Em biết chia bài toán khó thành nhiều phần và thử từng cách.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "spatial",
+    "Năng lực",
+    "Em hình dung được vật thể 3D, sơ đồ, bản vẽ và chuyển động.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "circuits",
+    "Năng lực",
+    "Em có thể học hoặc đã thử đọc sơ đồ mạch, cảm biến, tín hiệu.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "data",
+    "Năng lực",
+    "Em biết hoặc sẵn sàng học cách đọc bảng, biểu đồ và rút kết luận.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "detail",
+    "Năng lực",
+    "Em thường tự kiểm tra lại kết quả, chú ý sai sót nhỏ.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "persist",
+    "Năng lực",
+    "Khi chưa giải được bài, em thử cách khác thay vì bỏ ngay.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "english",
+    "Năng lực",
+    "Em có thể đọc tài liệu tiếng Anh đơn giản hoặc kiên trì tra cứu.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "comm",
+    "Năng lực",
+    "Em có thể giải thích cách mình giải bài và phối hợp với người khác.",
+    "1–5; 0 chưa biết",
+    "Năng lực tự đánh giá"
+  ],
+  [
+    "b0",
+    "Big Five",
+    "Em muốn hiểu vì sao hai cách giải lại cho kết quả khác nhau.",
+    "1–5; 0 chưa biết",
+    "Cởi mở"
+  ],
+  [
+    "b1",
+    "Big Five",
+    "Nếu cách quen thuộc vẫn dùng được, em thường không muốn thử cách mới.",
+    "1–5; 0 chưa biết",
+    "Cởi mở (đảo chiều)"
+  ],
+  [
+    "b2",
+    "Big Five",
+    "Em tìm hiểu chủ đề chưa học chỉ vì tò mò.",
+    "1–5; 0 chưa biết",
+    "Cởi mở"
+  ],
+  [
+    "b3",
+    "Big Five",
+    "Em thường tránh chủ đề lạ vì thích việc quen thuộc.",
+    "1–5; 0 chưa biết",
+    "Cởi mở (đảo chiều)"
+  ],
+  [
+    "b4",
+    "Big Five",
+    "Em chia bài lớn thành bước nhỏ và đặt hạn từng bước.",
+    "1–5; 0 chưa biết",
+    "Tận tâm / tổ chức"
+  ],
+  [
+    "b5",
+    "Big Five",
+    "Em thường để sát hạn mới bắt đầu dù biết việc từ trước.",
+    "1–5; 0 chưa biết",
+    "Tận tâm / tổ chức (đảo chiều)"
+  ],
+  [
+    "b6",
+    "Big Five",
+    "Trước khi nộp bài, em kiểm tra lỗi và kết quả.",
+    "1–5; 0 chưa biết",
+    "Tận tâm / tổ chức"
+  ],
+  [
+    "b7",
+    "Big Five",
+    "Em thường bỏ qua sắp xếp tài liệu dù sẽ dùng lại.",
+    "1–5; 0 chưa biết",
+    "Tận tâm / tổ chức (đảo chiều)"
+  ],
+  [
+    "b8",
+    "Big Five",
+    "Em chủ động bắt chuyện với người mới trong hoạt động nhóm.",
+    "1–5; 0 chưa biết",
+    "Hướng ngoại"
+  ],
+  [
+    "b9",
+    "Big Five",
+    "Em thích quan sát hơn là chủ động phát biểu trong nhóm.",
+    "1–5; 0 chưa biết",
+    "Hướng ngoại (đảo chiều)"
+  ],
+  [
+    "b10",
+    "Big Five",
+    "Em có năng lượng khi trao đổi trực tiếp với nhiều người.",
+    "1–5; 0 chưa biết",
+    "Hướng ngoại"
+  ],
+  [
+    "b11",
+    "Big Five",
+    "Sau hoạt động đông người, em thường muốn ở một mình.",
+    "1–5; 0 chưa biết",
+    "Hướng ngoại (đảo chiều)"
+  ],
+  [
+    "b12",
+    "Big Five",
+    "Khi bất đồng, em cố hiểu lý do của người khác trước khi phản hồi.",
+    "1–5; 0 chưa biết",
+    "Hợp tác"
+  ],
+  [
+    "b13",
+    "Big Five",
+    "Khi tranh luận, em thường muốn thắng hơn là tìm phương án chung.",
+    "1–5; 0 chưa biết",
+    "Hợp tác (đảo chiều)"
+  ],
+  [
+    "b14",
+    "Big Five",
+    "Em sẵn sàng hỗ trợ bạn gặp khó khăn nếu có thể.",
+    "1–5; 0 chưa biết",
+    "Hợp tác"
+  ],
+  [
+    "b15",
+    "Big Five",
+    "Em thường mất kiên nhẫn khi người khác mắc lỗi nhỏ.",
+    "1–5; 0 chưa biết",
+    "Hợp tác (đảo chiều)"
+  ],
+  [
+    "b16",
+    "Big Five",
+    "Khi kế hoạch đổi bất ngờ, em có thể bình tĩnh sắp xếp lại việc.",
+    "1–5; 0 chưa biết",
+    "Ổn định cảm xúc (tự nhận)"
+  ],
+  [
+    "b17",
+    "Big Five",
+    "Khi bài khó chưa giải được, em thường lo đến mức khó tập trung.",
+    "1–5; 0 chưa biết",
+    "Ổn định cảm xúc (tự nhận) (đảo chiều)"
+  ],
+  [
+    "b18",
+    "Big Five",
+    "Sau khi làm sai, em có thể thử lại và rút kinh nghiệm.",
+    "1–5; 0 chưa biết",
+    "Ổn định cảm xúc (tự nhận)"
+  ],
+  [
+    "b19",
+    "Big Five",
+    "Em thường khó giữ bình tĩnh khi có nhiều việc gấp.",
+    "1–5; 0 chưa biết",
+    "Ổn định cảm xúc (tự nhận) (đảo chiều)"
+  ],
+  [
+    "desk",
+    "Môi trường",
+    "Ngồi máy tính nhiều giờ để phân tích, thiết kế hoặc lập trình.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "lab",
+    "Môi trường",
+    "Làm trong phòng thí nghiệm hoặc với mô hình, thiết bị.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "factory",
+    "Môi trường",
+    "Làm trong môi trường xưởng/nhà máy, tuân thủ quy trình.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "field",
+    "Môi trường",
+    "Đi hiện trường, di chuyển hoặc theo tiến độ dự án.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "team",
+    "Môi trường",
+    "Phối hợp với nhóm, trao đổi với khách hàng hoặc bộ phận khác.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "learn",
+    "Môi trường",
+    "Dành thời gian đều đặn để học công nghệ mới.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "detailenv",
+    "Môi trường",
+    "Làm công việc đòi hỏi kiểm tra tỉ mỉ, lặp thử nghiệm.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "research",
+    "Môi trường",
+    "Dành nhiều tuần đọc tài liệu, đặt giả thuyết và thử nghiệm, chấp nhận chưa có kết quả ngay.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "product",
+    "Môi trường",
+    "Tạo sản phẩm đáp ứng yêu cầu, thử với người dùng và cải tiến.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "operations",
+    "Môi trường",
+    "Theo dõi thiết bị/quy trình, xử lý sự cố và tối ưu ổn định.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "customer",
+    "Môi trường",
+    "Trao đổi khách hàng, giải thích phương án, chi phí và trách nhiệm kỹ thuật.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "precision",
+    "Môi trường",
+    "Lặp đo đạc/kiểm thử chính xác theo tiêu chuẩn, ghi chép đầy đủ.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "safety",
+    "Môi trường",
+    "Tuân thủ quy trình an toàn nghiêm ngặt, dừng việc khi có rủi ro.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "deadline",
+    "Môi trường",
+    "Làm theo tiến độ dự án, phối hợp nhiều bộ phận và điều chỉnh kế hoạch.",
+    "1–5; 0 chưa biết",
+    "Phù hợp môi trường"
+  ],
+  [
+    "ai0",
+    "AI",
+    "Khi AI tạo mã hoặc lời giải, em muốn tự kiểm thử và hiểu nguyên lý trước khi dùng.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai1",
+    "AI",
+    "Khi AI đưa thông tin, em kiểm tra nguồn hoặc bằng chứng độc lập.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai2",
+    "AI",
+    "Khi có công cụ mới, em học cách dùng và giới hạn của nó.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai3",
+    "AI",
+    "Em muốn học kiến thức nền đủ để phát hiện lỗi của AI dù phải học lâu.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai4",
+    "AI",
+    "Em sẵn sàng kiểm thử và chịu trách nhiệm về kết quả dùng AI.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai5",
+    "AI",
+    "Khi công nghệ thay đổi, em học kỹ năng mới thay vì lặp lại cách làm cũ.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai6",
+    "AI",
+    "Em muốn hiểu bảo mật, dữ liệu cá nhân và bản quyền khi dùng AI.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "ai7",
+    "AI",
+    "Em muốn dùng AI hỗ trợ dự án nhưng tự giải thích được quyết định.",
+    "1–5; 0 chưa biết",
+    "Tự đánh giá khả năng thích ứng"
+  ],
+  [
+    "childToy",
+    "Bối cảnh/mục tiêu",
+    "Khoảng 6–12 tuổi, hoạt động/đồ chơi nào em tự chọn nhiều nhất?",
+    "0: Lego, mô hình, xe | 1: Xếp hình, giải đố | 2: Game, khám phá máy tính | 3: Mạch điện, robot, đồ có pin | 4: Vẽ, xây mô hình, thủ công | 5: Thí nghiệm, thiên nhiên | 6: Tổ chức trò chơi, kinh doanh, giúp người khác | 7: Không nhớ/chưa có cơ hội",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "childDream",
+    "Bối cảnh/mục tiêu",
+    "Hồi nhỏ, em từng mơ ước làm gì nhất?",
+    "0: Chế tạo máy/robot/xe | 1: Xây dựng cầu, nhà | 2: Tạo phần mềm, game | 3: Nghiên cứu khoa học | 4: Dạy học, y tế, giúp người khác | 5: Kinh doanh/dẫn dắt | 6: Nghệ thuật/thiết kế | 7: Không nhớ/thay đổi nhiều",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "freeTime",
+    "Bối cảnh/mục tiêu",
+    "Có 3 giờ rảnh không bị chấm điểm, em muốn thử việc gì?",
+    "0: Tạo sản phẩm số | 1: Giải bài dữ liệu/logic | 2: Lắp thiết bị/mạch | 3: Vẽ mô hình máy/nhà | 4: Cải tiến quy trình | 5: Khám phá vật liệu/nước/năng lượng | 6: Sáng tạo nội dung, kinh doanh, giúp người | 7: Chưa biết",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "experience",
+    "Bối cảnh/mục tiêu",
+    "Trong 12 tháng qua, em đã thực sự làm hoạt động nào thường xuyên nhất?",
+    "0: Viết mã, bảng tính, ứng dụng | 1: Lắp/sửa/mô phỏng thiết bị | 2: Thiết kế/chế tạo mô hình | 3: Thí nghiệm, phân tích dữ liệu | 4: Tổ chức dự án, phân bổ việc | 5: Sáng tạo, hỗ trợ người khác, kinh doanh | 6: Chưa có cơ hội",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "futureRole",
+    "Bối cảnh/mục tiêu",
+    "Sau 10 năm em muốn thành quả công việc của mình là gì?",
+    "0: Sản phẩm số nhiều người dùng | 1: Khám phá mới, bài báo, công nghệ mới | 2: Robot, máy/hệ điện vận hành thật | 3: Công trình, nhà máy hoặc quy trình tốt hơn | 4: Doanh nghiệp riêng/đội ngũ mình dẫn dắt | 5: Ổn định và cân bằng | 6: Tác động xã hội/môi trường | 7: Chưa hình dung",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "education",
+    "Bối cảnh/mục tiêu",
+    "Nếu ngành cần học chuyên sâu, em sẵn sàng đến mức nào?",
+    "0: Đại học rồi đi làm | 1: Học thêm chứng chỉ, ngoại ngữ, dự án | 2: Có thể học thạc sĩ | 3: Có thể cân nhắc tiến sĩ/nghiên cứu | 4: Ưu tiên học nghề/đi làm sớm | 5: Chưa biết",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "salaryTrade",
+    "Bối cảnh/mục tiêu",
+    "Hai việc đều hợp năng lực. Ba năm đầu, em chọn gì?",
+    "0: Lương cao hơn nhưng nhiệm vụ lặp lại, ít học thêm | 1: Lương thấp hơn nhưng học kỹ năng sâu, có người hướng dẫn | 2: Lương vừa phải, ổn định, có thời gian sống và tự học | 3: Chưa đủ thông tin",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "locationTrade",
+    "Bối cảnh/mục tiêu",
+    "Nếu việc yêu thích yêu cầu làm xa hoặc ở nhà máy, em chọn gì?",
+    "0: Sẵn sàng nếu an toàn | 1: Chấp nhận đi xa một số dự án | 2: Ưu tiên gần nhà/văn phòng | 3: Chưa biết",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "workChoice",
+    "Bối cảnh/mục tiêu",
+    "Nếu chọn môi trường thực tập, em muốn nhất?",
+    "0: Văn phòng máy tính | 1: Phòng lab nghiên cứu/thí nghiệm | 2: Nhà máy/xưởng sản xuất | 3: Công trường/hiện trường | 4: Nhóm vận hành/khách hàng | 5: Chưa biết",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "researchChoice",
+    "Bối cảnh/mục tiêu",
+    "Trong cùng lĩnh vực, em muốn nhiệm vụ nào hơn?",
+    "0: Nghiên cứu nguyên lý mới, có thể chưa ra sản phẩm | 1: Xây sản phẩm theo yêu cầu, thử với người dùng | 2: Vận hành hệ thống, xử lý sự cố | 3: Tùy dự án/chưa biết",
+    "Đối chiếu, không tính điểm"
+  ],
+  [
+    "growthChoice",
+    "Bối cảnh/mục tiêu",
+    "Nếu AI làm tốt một phần việc đang học, em ưu tiên gì?",
+    "0: Học kiểm chứng, kiến thức nền và nhiệm vụ khó hơn | 1: Đổi sang công việc ít dùng máy tính | 2: Tiếp tục việc lặp lại hiện tại | 3: Chưa biết/muốn được hướng dẫn",
+    "Đối chiếu, không tính điểm"
+  ]
+]
