@@ -42,6 +42,7 @@ const majorNames={"software":"Kỹ thuật phần mềm","data":"Khoa học dữ
 const answerKeys=["r0","r1","r2","r3","r4","r5","r6","r7","r8","r9","r10","r11","r12","r13","r14","r15","r16","r17","software0","software1","software2","software3","data0","data1","data2","data3","cyber0","cyber1","cyber2","cyber3","chip0","chip1","chip2","chip3","embedded0","embedded1","embedded2","embedded3","robot0","robot1","robot2","robot3","power0","power1","power2","power3","mechanic0","mechanic1","mechanic2","mechanic3","civil0","civil1","civil2","civil3","industrial0","industrial1","industrial2","industrial3","chemical0","chemical1","chemical2","chemical3","env0","env1","env2","env3","pair0","pair1","pair2","pair3","pair4","pair5","pair6","pair7","pair8","pair9","pair10","pair11","pair12","pair13","pair14","pair15","pair16","pair17","math","phys","chem","code","logic","spatial","circuits","data","detail","persist","english","comm","b0","b1","b2","b3","b4","b5","b6","b7","b8","b9","b10","b11","b12","b13","b14","b15","b16","b17","b18","b19","desk","lab","factory","field","team","learn","detailenv","research","product","operations","customer","precision","safety","deadline","ai0","ai1","ai2","ai3","ai4","ai5","ai6","ai7"];
 const headers=["Submission_ID","Submitted_at_UTC","Version","Conclusion","Priority","Fit","Technical","Coverage_pct","Future_index","AI_readiness","RIASEC_R","RIASEC_I","RIASEC_A","RIASEC_S","RIASEC_E","RIASEC_C","Big5_O","Big5_C","Big5_E","Big5_A","Big5_S","Confidence","Roadmap","Answers_JSON","Goals_JSON"];
 
+const supplementalGoals={"salarytarget":["Ưu tiên phù hợp, chưa đặt con số","20–30 triệu/tháng","30–50 triệu/tháng","Trên 50 triệu/tháng"],"hours":["1–2 giờ","3–5 giờ","6 giờ trở lên"],"training":["Đại học","Cao đẳng / học nghề","Cân nhắc cả hai"],"mobility":["Ưu tiên gần nhà","Có thể đi tỉnh/thành khác","Có thể cân nhắc nước ngoài"]};
 const WEBSITE="https://ptquanh.github.io/Tu-Van-Chon-Nganh/";
 function setupOwner_(){
  const ss=SpreadsheetApp.getActiveSpreadsheet();if(!ss)throw Error("Open Apps Script from the target spreadsheet.");
@@ -57,7 +58,8 @@ function saveAssessment(payload,code){
  if(JSON.stringify(payload).length>25000)throw Error("Invalid request size");
  const raw=payload.answers;if(!raw||typeof raw!=="object"||Object.keys(raw).length!==answerKeys.length)throw Error("Invalid answers");
  const answers={};for(const k of answerKeys){const n=raw[k],max=k.startsWith("pair")?3:5;if(!Number.isInteger(n)||n<0||n>max)throw Error("Invalid answer");answers[k]=n;}
- const g=payload.goals||{},goals={choices:{},priorities:[],quiz:[]};for(const q of contextQ){const n=g.choices&&g.choices[q[0]];if(Number.isInteger(n)&&n>=0&&n<q[2].length)goals.choices[q[0]]=n;}
+ const g=payload.goals||{},goals={choices:{},supplemental:{},priorities:[],quiz:[]};for(const q of contextQ){const n=g.choices&&g.choices[q[0]];if(Number.isInteger(n)&&n>=0&&n<q[2].length)goals.choices[q[0]]=n;}
+ for(const [k,options] of Object.entries(supplementalGoals)){const n=g.supplemental&&g.supplemental[k];if(Number.isInteger(n)&&n>=0&&n<options.length)goals.supplemental[k]=n;}
  goals.priorities=(Array.isArray(g.priorities)?g.priorities:[]).filter(x=>["income","stable","flex","balance","impact"].includes(x)).slice(0,5);
  goals.quiz=(Array.isArray(g.quiz)?g.quiz:[]).slice(0,3).map(x=>Number.isInteger(x)&&x>=-1&&x<=2?x:-1);
  if(DriveApp.getFileById(sheetId).getSharingAccess()!==DriveApp.Access.PRIVATE)throw Error("Sheet must be Restricted");

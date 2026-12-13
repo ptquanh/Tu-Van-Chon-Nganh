@@ -1041,5 +1041,33 @@
     "Nếu AI làm tốt một phần việc đang học, em ưu tiên gì?",
     "0: Học kiểm chứng, kiến thức nền và nhiệm vụ khó hơn | 1: Đổi sang công việc ít dùng máy tính | 2: Tiếp tục việc lặp lại hiện tại | 3: Chưa biết/muốn được hướng dẫn",
     "Đối chiếu, không tính điểm"
+  ],
+  [
+    "salarytarget",
+    "Hồ sơ / mục tiêu bổ sung",
+    "Mục tiêu thu nhập sau khoảng 5–8 năm",
+    "0: Ưu tiên phù hợp, chưa đặt con số | 1: 20–30 triệu/tháng | 2: 30–50 triệu/tháng | 3: Trên 50 triệu/tháng",
+    "Lưu Goals_JSON.supplemental"
+  ],
+  [
+    "hours",
+    "Hồ sơ / mục tiêu bổ sung",
+    "Thời gian trải nghiệm ngành mỗi tuần",
+    "0: 1–2 giờ | 1: 3–5 giờ | 2: 6 giờ trở lên",
+    "Lưu Goals_JSON.supplemental"
+  ],
+  [
+    "training",
+    "Hồ sơ / mục tiêu bổ sung",
+    "Định hướng đào tạo",
+    "0: Đại học | 1: Cao đẳng / học nghề | 2: Cân nhắc cả hai",
+    "Lưu Goals_JSON.supplemental"
+  ],
+  [
+    "mobility",
+    "Hồ sơ / mục tiêu bổ sung",
+    "Khả năng đi học/làm xa",
+    "0: Ưu tiên gần nhà | 1: Có thể đi tỉnh/thành khác | 2: Có thể cân nhắc nước ngoài",
+    "Lưu Goals_JSON.supplemental"
   ]
 ]
