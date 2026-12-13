@@ -23,7 +23,8 @@ def fill_page(page, value=5, focus="software"):
             n = value if not focus or key.startswith(focus) else 1
         else:
             n = value
-        q.locator(f'input[data-answer][value="{n}"]').check(force=True)
+        q.locator(f'label:has(input[data-answer][value="{n}"])').click()
+        assert q.locator(f'input[data-answer][value="{n}"]').is_checked(), f"Label click failed for {key}"
 def next_page(page):
     page.locator('[data-action="next"]').click()
 def finish(page, value=5, focus="software"):
@@ -33,7 +34,8 @@ def finish(page, value=5, focus="software"):
         next_page(page)
     assert not page.locator('[data-action="next"]').count(), "Survey did not finish"
 def no_overflow(page):
-    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), "Horizontal overflow"
+    overflow=page.evaluate("""() => ({width:innerWidth, scroll:document.documentElement.scrollWidth, offending:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>innerWidth+1||r.left< -1)}).slice(0,12).map(e=>({tag:e.tagName,cls:e.className,txt:(e.textContent||'').slice(0,65),right:Math.round(e.getBoundingClientRect().right)}))})""")
+    assert overflow["scroll"] <= overflow["width"] + 1, f"Horizontal overflow: {overflow}"
 with sync_playwright() as p:
     launch={"headless":True}
     if os.environ.get("CHROMIUM_PATH"): launch["executable_path"]=os.environ["CHROMIUM_PATH"]
@@ -75,6 +77,9 @@ with sync_playwright() as p:
         expect(page.get_by_text("NGÀNH DUY NHẤT ĐƯỢC ĐỀ XUẤT",exact=True)).to_have_count(1)
         assert page.locator("#save-status").inner_text().startswith("Chưa có kết nối")
         no_overflow(page)
+        page.locator("details").filter(has=page.locator("summary",has_text="Nguồn tham khảo")).locator("summary").click()
+        no_overflow(page)
+        page.locator("details").filter(has=page.locator("summary",has_text="Nguồn tham khảo")).locator("summary").click()
         with page.expect_download() as download:
             page.locator('[data-action="download"]').click()
         report = Path(download.value.path()).read_text(encoding="utf-8")
